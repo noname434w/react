@@ -1,0 +1,24 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #fff; }
+.container {
+  max-width: 700px;
+  margin: 1rem auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  background-color: #f9f9f9;
+}
+.task-list { list-style-type: none; padding: 0; }
+.add-form { display: flex; gap: 8px; margin-bottom: 12px; }
+.add-form input { flex: 1; padding: 8px; }
+button { padding: 6px 10px; cursor: pointer; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; margin: 12px 0; flex-wrap: wrap; gap: 8px; }
+.filters { display: flex; gap: 6px; }
+.filters button.active { background: #222; color: #fff; }
+.counter { color: #555; font-size: 0.9rem; }
+.task { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #eee; }
+.task .text, .task .edit-input { flex: 1; }
+.task .edit-input { padding: 4px; }
+.task.done .text { text-decoration: line-through; color: #888; }
+.error { color: #b00020; }
+.empty { color: #777; }
+.clear { margin-top: 12px; }
